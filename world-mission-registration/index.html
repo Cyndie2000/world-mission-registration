@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>World Mission Cultural Day Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>World Mission Cultural Day Registration</h1>
+
+        <form id="registrationForm">
+
+            <input type="text" id="fullName" placeholder="Full Name">
+
+<input type="email" id="email" placeholder="Email Address">
+
+<input type="text" id="phone" placeholder="Phone Number">
+
+<div class="radio-group">
+    <label>
+        <input type="radio" name="gender" value="Male"> Male
+    </label>
+
+    <label>
+        <input type="radio" name="gender" value="Female"> Female
+    </label>
+</div>
+
+<input type="text" id="country" placeholder="Country / Culture Represented">
+
+<select id="participationType">
+    <option value="">Select Participation Type</option>
+    <option value="Performer">Performer</option>
+    <option value="Volunteer">Volunteer</option>
+    <option value="Attendee">Attendee</option>
+</select>
+
+<textarea id="requests" placeholder="Special Requests"></textarea>
+
+<label class="terms">
+    <input type="checkbox" id="terms">
+    I agree to the Terms & Conditions
+</label>
+
+<button type="submit">Register</button>
+
+        </form>
+
+        <input type="text" id="search" placeholder="Search participants...">
+
+        <h2>Registered Participants</h2>
+<div id="participantList"></div>
+
+    </div>
+
+<script src="script.js"></script>
+</body>
+</html>
